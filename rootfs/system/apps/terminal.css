@@ -1,0 +1,40 @@
+/* Терминал */
+
+.term { flex-direction: column; background: #16181a; height: 100%; width: 100%; }
+
+.tout {
+    flex: 1;
+    overflow: hidden;
+    padding: 10px 14px;
+    background: #16181a;
+}
+.tl {
+    font-size: 13px;
+    font-family: mono;
+    line-height: 20px;
+    height: 20px;
+    color: #dcdad5;
+    white-space: nowrap;
+    overflow: hidden;
+}
+.tprompt { color: #e0a44a; font-size: 13px; font-family: mono; white-space: nowrap; }
+.terr { color: #f0a08a; }
+.tok { color: #7fd4a8; }
+
+.tinput-line {
+    height: 30px;
+    display: flex;
+    align-items: center;
+    padding: 0 14px;
+    border-top: 1px solid #26292e;
+    background: #16181a;
+}
+.tinp {
+    font-size: 13px;
+    font-family: mono;
+    color: #ffffff;
+    white-space: nowrap;
+    line-height: 20px;
+}
+.term .caret { background: #e8e6e2; height: 18px; }
+.term .caret.off { background: transparent; }

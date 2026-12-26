@@ -1,0 +1,5 @@
+build/
+serial.log
+__pycache__/
+*.pyc
+.DS_Store

@@ -1,0 +1,48 @@
+/* Текстовый редактор */
+
+.editor { flex-direction: column; }
+
+.etoolbar {
+    height: 44px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 0 14px;
+    background: #fbfaf8;
+    border-bottom: 1px solid #e8e5de;
+}
+.epath {
+    font-size: 13px;
+    font-family: mono;
+    color: #5b5e62;
+    white-space: nowrap;
+    overflow: hidden;
+}
+.estatus { font-size: 13px; color: #8f8b82; white-space: nowrap; }
+
+.ecode {
+    flex: 1;
+    overflow: hidden;
+    background: #1e2023;
+    padding: 8px 0;
+}
+.lines { position: relative; }
+.ln-row { display: flex; height: 22px; align-items: center; }
+.ln {
+    width: 46px;
+    text-align: right;
+    padding-right: 12px;
+    font-size: 13px;
+    font-family: mono;
+    color: #4b5561;
+    line-height: 22px;
+    white-space: nowrap;
+}
+.lc {
+    white-space: pre;
+    font-size: 13px;
+    font-family: mono;
+    line-height: 22px;
+    color: #e8e6e2;
+}
+.editor .caret { background: #e0a44a; }

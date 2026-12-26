@@ -1,0 +1,230 @@
+/* Lumen OS — theme.css — calm instrument: warm graphite + one amber accent */
+
+body { margin: 0; }
+
+.screen {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+/* ---------- обои ---------- */
+.wall {
+    position: absolute;
+    left: 0; top: 0;
+    width: 100%; height: 100%;
+    background: linear-gradient(180deg, #16181a 0%, #1d2024 55%, #24211d 100%);
+}
+.wall-grid {
+    position: absolute;
+    left: 0; top: 0;
+    width: 100%; height: 100%;
+    background-color: rgba(255, 255, 255, 0.02);
+}
+
+/* ---------- верхняя панель ---------- */
+.topbar {
+    position: absolute;
+    left: 0; top: 0; right: 0;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 12px;
+    background: #1c1e21;
+    border-bottom: 1px solid #2b2e33;
+    z-index: 900;
+}
+.tb-left, .tb-right { display: flex; align-items: center; gap: 4px; }
+.tb-center { display: flex; align-items: center; gap: 12px; }
+.brand { display: flex; align-items: center; gap: 8px; padding: 6px 10px; border-radius: 8px; font-weight: bold; }
+.brand:hover { background: #26292e; }
+.logo { color: #e0a44a; font-size: 16px; }
+.brand-text { color: #f2f0ec; font-size: 14px; font-weight: bold; }
+.tb-btn { padding: 7px 11px; border-radius: 8px; color: #d6d3cd; font-size: 14px; }
+.tb-btn:hover { background: #26292e; color: #ffffff; }
+.tb-btn.power:hover { background: #3a2320; color: #f0a08a; }
+.clock { color: #f5f4f1; font-weight: bold; font-size: 14px; }
+.date { color: #8f8b82; font-size: 13px; }
+
+/* ---------- док ---------- */
+.dock {
+    position: absolute;
+    left: 0; right: 0; bottom: 12px;
+    display: flex;
+    justify-content: center;
+    z-index: 800;
+}
+.dock-inner {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    padding: 6px;
+    border-radius: 16px;
+    background: #1c1e21;
+    border: 1px solid #2b2e33;
+}
+.dock-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3px;
+    padding: 8px 10px;
+    border-radius: 12px;
+}
+.dock-item:hover { background: #26292e; }
+.dock-item.on { background: #26292e; }
+.dock-ico {
+    width: 38px; height: 38px;
+    border-radius: 10px;
+    color: #ffffff;
+    font-size: 17px;
+    text-align: center;
+    line-height: 38px;
+}
+.dock-label { color: #b8b4ac; font-size: 12px; }
+
+.ico-files    { background: #e0a44a; }
+.ico-editor   { background: #3f6d6a; }
+.ico-terminal { background: #2f3b46; }
+.ico-about    { background: #6b5b7d; }
+
+/* ---------- лаунчер ---------- */
+.backdrop {
+    position: absolute;
+    left: 0; top: 0; right: 0; bottom: 0;
+    z-index: 950;
+}
+.launcher {
+    position: absolute;
+    left: 12px; top: 52px;
+    width: 420px;
+    z-index: 960;
+    background: #1e2023;
+    border: 1px solid #2b2e33;
+    border-radius: 14px;
+    padding: 14px;
+    box-shadow: 0 24px 48px rgba(0,0,0,.45);
+}
+.launcher-title { font-size: 12px; font-weight: bold; color: #8f8b82; letter-spacing: 0; margin-bottom: 8px; }
+.lgrid { display: flex; flex-direction: column; gap: 2px; }
+.ltile { display: flex; align-items: center; gap: 12px; padding: 10px; border-radius: 10px; }
+.ltile:hover { background: #26292e; }
+.lico {
+    width: 38px; height: 38px;
+    border-radius: 10px;
+    color: #ffffff;
+    font-size: 17px;
+    text-align: center;
+    line-height: 38px;
+}
+.ltext { display: flex; flex-direction: column; gap: 2px; }
+.lname { font-size: 14px; font-weight: bold; color: #f2f0ec; }
+.ldesc { font-size: 13px; color: #8f8b82; }
+
+/* ---------- окна ---------- */
+.win {
+    position: absolute;
+    background: #f4f3f0;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 22px 50px rgba(0,0,0,.45);
+    border: 1px solid #1c1e21;
+}
+.wtitle {
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 10px 0 12px;
+    background: #eceae6;
+    border-bottom: 1px solid #e0ddd6;
+}
+.wtitle-left { display: flex; align-items: center; gap: 9px; }
+.wico {
+    width: 22px; height: 22px;
+    border-radius: 6px;
+    color: #ffffff;
+    font-size: 12px;
+    text-align: center;
+    line-height: 22px;
+}
+.wtitle-text { font-size: 14px; font-weight: bold; color: #2e3134; }
+.wtitle-btns { display: flex; align-items: center; gap: 4px; }
+.wbtn {
+    width: 28px; height: 28px;
+    border-radius: 7px;
+    text-align: center;
+    line-height: 28px;
+    font-size: 13px;
+    color: #6f6b63;
+}
+.wbtn:hover { background: #e1ded7; color: #2e3134; }
+.wclose:hover { background: #f6ddd5; color: #b3402a; }
+.wbody { overflow: hidden; }
+
+/* ---------- приложения ---------- */
+.app {
+    display: flex;
+    height: 100%;
+    width: 100%;
+    background: #f4f3f0;
+    color: #24272a;
+    font-size: 14px;
+}
+.fspacer { flex: 1; }
+
+.tbtn {
+    padding: 8px 14px;
+    border-radius: 8px;
+    border: 1px solid #ddd9d2;
+    background: #ffffff;
+    color: #3a3d41;
+    font-size: 14px;
+    white-space: nowrap;
+}
+.tbtn:hover { background: #eeece8; border-color: #cfccc4; }
+.tbtn.primary { background: #1c1e21; border-color: #1c1e21; color: #f5f4f1; font-weight: bold; }
+.tbtn.primary:hover { background: #2e3236; border-color: #2e3236; }
+
+/* ---------- модальные окна ---------- */
+.overlay {
+    position: absolute;
+    left: 0; top: 0; right: 0; bottom: 0;
+    background: rgba(12,14,16,.55);
+    z-index: 2000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.modal {
+    width: 400px;
+    background: #1e2023;
+    border: 1px solid #2b2e33;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 24px 48px rgba(0,0,0,.5);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.modal-title { font-size: 16px; font-weight: bold; color: #f2f0ec; }
+.mhint { font-size: 13px; color: #8f8b82; }
+.minput {
+    display: flex;
+    align-items: center;
+    height: 40px;
+    padding: 0 12px;
+    border-radius: 8px;
+    border: 1px solid #e0a44a;
+    background: #26292e;
+    overflow: hidden;
+}
+.mplaceholder { color: #6f6b63; font-size: 14px; }
+.mtext { font-size: 14px; color: #f2f0ec; white-space: nowrap; }
+.merror { font-size: 13px; color: #f0a08a; }
+.modal-btns { display: flex; justify-content: flex-end; gap: 8px; margin-top: 4px; }
+
+.caret { display: inline-block; width: 2px; height: 18px; background: #e0a44a; }
+.caret.off { background: transparent; }

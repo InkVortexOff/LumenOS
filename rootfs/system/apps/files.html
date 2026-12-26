@@ -1,0 +1,22 @@
+<div class="app files">
+  <div class="sidebar">
+    <div class="side-title">МЕСТА</div>
+    <div class="{{home_cls}}" data-act="files:place:/home/user"><span class="si-ico">⌂</span><span>Домой</span></div>
+    <div class="{{docs_cls}}" data-act="files:place:/docs"><span class="si-ico">◆</span><span>Документы</span></div>
+    <div class="{{sys_cls}}" data-act="files:place:/system"><span class="si-ico">⚙</span><span>Система</span></div>
+    <div class="{{root_cls}}" data-act="files:place:/"><span class="si-ico">▸</span><span>Корень</span></div>
+    <div class="side-fill"></div>
+    <div class="side-stat">{{fsstat}}</div>
+  </div>
+  <div class="fmain">
+    <div class="ftoolbar">
+      <div class="crumbs">{{crumbs}}</div>
+      <div class="fspacer"></div>
+      <button class="tbtn" data-act="files:up">↑ Вверх</button>
+      <button class="tbtn" data-act="files:newdir">+ Папка</button>
+      <button class="tbtn primary" data-act="files:newfile">+ Файл</button>
+    </div>
+    <div class="flist"><div class="rows">{{list}}</div></div>
+    <div class="ffooter">{{footer}}</div>
+  </div>
+</div>
